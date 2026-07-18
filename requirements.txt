@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pandas
+scikit-learn
+xgboost
+fastapi
+uvicorn
+requests
+joblib
