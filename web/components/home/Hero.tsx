@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import heroImage from "@/public/images/hero-horseman-meknes.jpg";
+import heroImage from "@/public/images/image1.jpeg";
 
 export default function Hero() {
   return (

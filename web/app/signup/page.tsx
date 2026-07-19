@@ -3,7 +3,7 @@
 import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
 import AuthShell from "@/components/auth/AuthShell";
-import signupImage from "@/public/images/fantasia-fes.jpg";
+import signupImage from "@/public/images/image3.jpeg";
 import { signup } from "./actions";
 
 function SubmitButton() {

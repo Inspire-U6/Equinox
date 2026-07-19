@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import eleveurImage from "@/public/images/eleveur-cheval.jpg";
+import eleveurImage from "@/public/images/image4.jpeg";
 
 const stats = [
   {
